@@ -17,14 +17,14 @@ key | command
 
 # Examples
 
-```json
+```jinja2
 {
     "name": "{{ name_dev }}",
     "age": "{{ age }}"
 }
 ```
 
-```json
+```jinja2
 {
     {% set products = [prod1, prod2] %}
 
