@@ -19,19 +19,25 @@ key | command
 
 ```jinja2
 {
+    {# This is a comment in body #}
     "name": "{{ name_dev }}",
     "age": "{{ age }}"
 }
 ```
 
 ```jinja2
+    {# URL #}
+    POST
+    https://host.com/{{ route }}/mac
+
+    {# Body #}
 {
-    {% set products = [prod1, prod2] %}
+    {% set products = [mac1, mac2] %}
 
     "products": [
         {% for product in products %}
         {
-            "{{loop.index}}": "{{ product | upper }}",
+            "mac": "{{ product | lower | replace(from=":", to="") }}",
             "index": "{{ loop.index }}"
         }
         {% endfor %}
